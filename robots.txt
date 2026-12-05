@@ -1,0 +1,24 @@
+# Inner Wisdom
+User-agent: *
+Allow: /
+Disallow: /thank-you/
+
+# AI and answer engines are welcome
+User-agent: GPTBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://innerwisdom.freebyrd.pro/sitemap.xml
